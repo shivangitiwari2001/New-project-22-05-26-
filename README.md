@@ -1,1 +1,3 @@
-# New-project-22-05-26-
+# New-project-22-05-26
+This is my Git Repository
+Author - Shivangi Tiwari
